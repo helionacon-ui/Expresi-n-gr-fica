@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Chuleta · Expresión Gráfica</title>
+<meta content="Lo esencial de cada tema de la asignatura en una sola página, lista para imprimir." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#0d6e5a" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Expresión" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Expresión Gráfica</a><span class="sep">›</span><span>UD1 · Geometría y sistemas de representación</span><span class="sep">›</span><span>T1 · Construcciones geométricas y tangencias</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">UD1 · Geometría y sistemas de representación</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Construcciones geométricas y tangencias</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Curvas cónicas y transformaciones en el plano</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Sistema diédrico</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Sistema axonométrico: isométrica y caballera</a>
+<div class="grp">UD2 · Normalización y representación industrial</div>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Normalización, formatos y escalas</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Vistas, cortes y secciones</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Acotación</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Elementos roscados</a>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Terminación y calidad de superficies</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Tolerancias dimensionales y ajustes</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Tolerancias geométricas</a>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Representaciones de conjunto y despiece</a>
+<div class="grp">UD3-UD4 · CAD y esquemas</div>
+<a href="tema-13.html" style="--tc:var(--c6)">T13 Diseño asistido por ordenador: CAD, transformaciones y GCS</a>
+<a href="tema-14.html" style="--tc:var(--c7)">T14 Esquemas eléctricos y electrónicos</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a aria-current="page" href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Chuleta</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Preguntas de desarrollo respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Ejercicios de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">El examen por dentro (2005-2012)</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas</a>
+</nav>
+<main>
+<section class="sec" id="chuleta" style="--tc:var(--c0);--tcs:var(--c0s)">
+<div class="sh"><span class="badge" aria-hidden="true">✎</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="chuleta-t">Chuleta</h2><p class="sub2">Lo esencial de cada tema en una sola página. Al imprimir sale en tres columnas y en blanco y negro.</p></div></div>
+<p class="no-print"><button type="button" class="bt" onclick="print()">🖨 Imprimir la chuleta</button></p><div class="chu"><div class="chc" style="--tc:var(--c2);--tcs:var(--c2s)"><h4>T1 · Construcciones geométricas y tangencias</h4><ul><li><b>Las herramientas del dibujo geométrico:</b> Con regla y compás se pueden resolver casi todos los problemas de este tema.</li><li><b>Tangencias: la regla del radio perpendicular:</b> Todo problema de tangencias se resuelve con una única propiedad: en el punto de tangencia, el radio es perpendicular a la tangente , y el centro de…</li><li><b>La idea de fondo: todo se reduce a lugares geométricos:</b> Cada construcción es la intersección de dos lugares geométricos .</li><li><b>Enlaces:</b> Un enlace es un arco tangente que une dos curvas o rectas con continuidad: no hay «picos» en el empalme.</li><li><b>Lo que tienes que saber:</b> Ángulo central α<sub>c</sub>=(360<sup>°</sup>)/n; interior α<sub>i</sub>=180<sup>°</sup>-α<sub>c</sub>; suma de interiores (n-2)·180<sup>°</sup>.</li></ul></div><div class="chc" style="--tc:var(--c3);--tcs:var(--c3s)"><h4>T2 · Curvas cónicas y transformaciones en el plano</h4><ul><li><b>Las cónicas como lugares geométricos:</b> Las tres cónicas se definen por distancias a los focos: elipse , suma de distancias a los dos focos constante (=2a); hipérbola , diferencia constante…</li><li><b>Transformaciones: homotecia, giro, simetría:</b> Una transformación mueve una figura sin (isometrías: giro, traslación, simetría) o con (homotecia, semejanza) cambio de tamaño.</li><li><b>Lo que tienes que saber:</b> Elipse: PF+PF'=2a; a<sup>2</sup>=b<sup>2</sup>+c<sup>2</sup>; excentricidad e=c/a&lt;1.</li></ul></div><div class="chc" style="--tc:var(--c4);--tcs:var(--c4s)"><h4>T3 · Sistema diédrico</h4><ul><li><b>Dos vistas para reconstruir un punto:</b> El sistema diédrico proyecta sobre dos planos perpendiculares: el horizontal (se ve «desde arriba») y el vertical (se ve «de frente»).</li><li><b>Verdadera magnitud, pertenencias y abatimientos:</b> En diédrico, casi nada se ve en verdadera magnitud: un segmento solo se ve «real» si es paralelo a un plano de proyección.</li><li><b>Qué resuelve el sistema diédrico:</b> Representa un objeto 3D en dos planos de proyección perpendiculares : el horizontal (planta) y el vertical (alzado).</li><li><b>Lo que tienes que saber:</b> Cota = distancia al plano horizontal (se mide en la proyección vertical); alejamiento = distancia al vertical (en la horizontal).</li></ul></div><div class="chc" style="--tc:var(--c5);--tcs:var(--c5s)"><h4>T4 · Sistema axonométrico: isométrica y caballera</h4><ul><li><b>Isométrica: tres ejes a 120°:</b> En el sistema isométrico, los tres ejes forman 120° entre sí.</li><li><b>Perspectiva caballera:</b> En la caballera, la cara frontal se dibuja en verdadera forma (círculos como círculos) y la profundidad se lleva en una dirección oblicua…</li><li><b>Representar en un solo dibujo con ejes:</b> La axonometría proyecta el objeto sobre un solo plano, con tres ejes que forman el «triedro».</li><li><b>Isométrica y caballera:</b> La caballera es más rápida para piezas con una cara frontal rica (con círculos): los círculos de la cara frontal se dibujan como círculos.</li><li><b>Lo que tienes que saber:</b> Isométrica: ejes a 120°; coeficiente teórico 0,816=√(2/3) en los tres ejes (en la práctica, 1).</li></ul></div><div class="chc" style="--tc:var(--c6);--tcs:var(--c6s)"><h4>T5 · Normalización, formatos y escalas</h4><ul><li><b>Formatos: la serie A:</b> Los formatos de papel se rigen por una idea elegante: un rectángulo de lados x e y tiene la propiedad de que, al partirlo por la mitad por el lado…</li><li><b>Escalas: la cota no cambia:</b> La escala es la relación entre la medida del dibujo y la medida real: E=dibujo/real.</li><li><b>Por qué se normaliza:</b> Un plano es un idioma común entre quien diseña, quien fabrica y quien inspecciona.</li><li><b>Lo que tienes que saber:</b> Formato A0: 841×1189 (≈1 m²); regla de semejanza y=x√2; A(n+1) = A(n)/2 por el lado mayor.</li><li><b>Elegir la escala de un plano paso a paso:</b> La escala normalizada se elige como la mayor que permite que la pieza quepa en el formato; las cotas siempre llevan la medida real.</li></ul></div><div class="chc" style="--tc:var(--c7);--tcs:var(--c7s)"><h4>T6 · Vistas, cortes y secciones</h4><ul><li><b>Elegir las vistas:</b> Una pieza se representa con el mínimo número de vistas que la definen sin ambigüedad.</li><li><b>Cortes, secciones y rayado:</b> El corte muestra el interior imaginando la pieza cortada por un plano y retirada la parte delante; lo cortado se raya (líneas finas a 45°…</li><li><b>Vistas: cómo elegirlas:</b> Sistema europeo ( primer diedro ): la vista de planta queda debajo del alzado y la vista lateral izquierda queda a la derecha .</li><li><b>Cortes y secciones:</b> Un corte muestra el interior imaginando que se parte la pieza con un plano: se ve la sección y lo que queda detrás .</li><li><b>Lo que tienes que saber:</b> Método del 1. er diedro: planta DEBAJO del alzado, perfil izquierdo a la DERECHA (símbolo: cono truncado con la vista pequeña a la derecha).</li></ul></div><div class="chc" style="--tc:var(--c8);--tcs:var(--c8s)"><h4>T7 · Acotación</h4><ul><li><b>Qué hay que acotar y desde dónde:</b> Una cota debe dar al operario toda la información que necesita y ninguna más : tamaños (largo, ancho, diámetros), posiciones de elementos y, si hace…</li><li><b>Cotas en serie, en paralelo y errores acumulados:</b> Con cotas en serie , cada una arranca donde acaba la anterior: los errores de fabricación se suman .</li><li><b>Acotar: qué se quiere decir:</b> La cota fija cuánto mide cada elemento y dónde está .</li><li><b>Lo que tienes que saber:</b> Toda cota = medida REAL de la pieza (la escala no afecta a las cifras).</li></ul></div><div class="chc" style="--tc:var(--c1);--tcs:var(--c1s)"><h4>T8 · Elementos roscados</h4><ul><li><b>Qué es una rosca y cómo se designa:</b> Una rosca es un filete helicoidal sobre un cilindro.</li><li><b>Dimensiones útiles de la rosca métrica:</b> En el perfil métrico ISO, el diámetro de núcleo del tornillo es aproximadamente d<sub>3</sub>≈ d-1,227p, y la altura del filete, h≈0,613p.</li><li><b>Lo que tienes que saber:</b> Designación: [perfil][Ø nominal]×[paso][LH][entradas]: M20, M20×1,5, Tr48×8, S70×10, Rd40×1/6″, W63,5×1/6″, R4″.</li></ul></div><div class="chc" style="--tc:var(--c2);--tcs:var(--c2s)"><h4>T9 · Terminación y calidad de superficies</h4><ul><li><b>Rugosidad: qué mide Ra:</b> Ninguna superficie mecanizada es perfectamente lisa.</li><li><b>Símbolos y elección del acabado:</b> El símbolo básico es una «V» con un trazo horizontal; si lleva un círculo, la superficie se obtiene sin arranque de viruta (fundición, forja); si el…</li><li><b>Por qué importa el acabado:</b> Una superficie «lisa» siempre tiene crestas y valles.</li><li><b>Lo que tienes que saber:</b> Clases: N12→50, N11→25, N10→12,5, N9→6,3, N8→3,2, N7→1,6, N6→0,8, N5→0,4, N4→0,2, N3→0,1 µm (Ra).</li></ul></div><div class="chc" style="--tc:var(--c3);--tcs:var(--c3s)"><h4>T10 · Tolerancias dimensionales y ajustes</h4><ul><li><b>Por qué hacen falta tolerancias:</b> Fabricar exactamente una medida es imposible y absurdamente caro.</li><li><b>Ajustes: juego, apriete e indeterminado:</b> Un ajuste combina un agujero y un eje del mismo nominal.</li><li><b>Por qué hay tolerancias:</b> Es imposible fabricar dos piezas idénticas.</li><li><b>El sistema ISO: letra y número:</b> Los valores se leen en las tablas según el diámetro nominal y el grado.</li><li><b>Lo que tienes que saber:</b> Agujero: T=D<sub>s</sub>-D<sub>i</sub>; D<sub>M</sub>=D<sub>N</sub>+D<sub>s</sub>; D<sub>m</sub>=D<sub>N</sub>+D<sub>i</sub>.</li></ul></div><div class="chc" style="--tc:var(--c4);--tcs:var(--c4s)"><h4>T11 · Tolerancias geométricas</h4><ul><li><b>Qué controlan las tolerancias geométricas:</b> Las tolerancias dimensionales dan el tamaño; las geométricas dan la forma, orientación y posición de los elementos.</li><li><b>Las cuatro familias de símbolos:</b> Forma: (sin datum): rectitud —, planicidad, redondez, cilindricidad.</li><li><b>Más allá del tamaño: la forma y la posición:</b> Las tolerancias dimensionales controlan medidas .</li><li><b>Cómo se lee la indicación:</b> Ejemplo: «⊥ | 0,05 | A»: la superficie debe estar contenida entre dos planos paralelos separados 0,05 mm y perpendiculares a la referencia A.</li><li><b>Lo que tienes que saber:</b> Forma: — rectitud, ⏥ planicidad, ○ redondez, ⌭ cilindridad, ⌒ perfil de línea, ⌓ perfil de superficie.</li></ul></div><div class="chc" style="--tc:var(--c5);--tcs:var(--c5s)"><h4>T12 · Representaciones de conjunto y despiece</h4><ul><li><b>De un conjunto a sus piezas:</b> Un dibujo de conjunto muestra el producto ensamblado y cómo encajan las piezas; el despiece da cada pieza por separado, con todas sus cotas, para…</li><li><b>Reglas de lectura y representación:</b> Las piezas contiguas se rayan en direcciones distintas; los elementos normalizados (tornillos, tuercas, rodamientos) se dibujan simplificados y se…</li><li><b>Qué es un dibujo de conjunto:</b> Muestra cómo se ensamblan las piezas de un mecanismo.</li><li><b>Lo que tienes que saber:</b> Lista de elementos: Marca | Cantidad | Designación | Norma | Material y medidas (de abajo arriba o aparte).</li></ul></div><div class="chc" style="--tc:var(--c6);--tcs:var(--c6s)"><h4>T13 · Diseño asistido por ordenador: CAD, transformaciones y GCS</h4><ul><li><b>Modelado 2D y 3D:</b> En 2D se construye con líneas, arcos y restricciones (paralelismo, tangencia, cotas); en 3D, un sólido se crea por extrusión de un perfil…</li><li><b>Transformaciones geométricas con matrices:</b> Cada transformación del plano se puede escribir como una matriz .</li><li><b>Lo que tienes que saber:</b> Traslación: 1 0 t<sub>x</sub> 0 1 t<sub>y</sub> 0 0 1; rotación: cosθ -sinθ 0 sinθ cosθ 0 0 0 1; escalado: s<sub>x</sub> 0 0 0 s<sub>y</sub> 0 0 0 1.</li></ul></div><div class="chc" style="--tc:var(--c7);--tcs:var(--c7s)"><h4>T14 · Esquemas eléctricos y electrónicos</h4><ul><li><b>Letras y símbolos de los elementos:</b> Cada elemento de un esquema lleva un símbolo normalizado y una letra de identificación (con número): K contactores y relés (KM1), F protecciones (F1…</li><li><b>Esquema de potencia y de mando:</b> Se dibujan por separado: el esquema de potencia (red, fusibles, contactor, relé térmico, motor), con trazo grueso y numeración de bornes 1-2, 3-4…</li><li><b>El lenguaje de los esquemas:</b> Un esquema representa cómo se conectan los componentes, no cómo están colocados físicamente.</li><li><b>Lo que tienes que saber:</b> Protecciones: ICP (potencia contratada) → IGA (instalación) → ID (personas, 30 mA) → PIA (uno por circuito).</li></ul></div></div></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>
