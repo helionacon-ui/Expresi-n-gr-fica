@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Expresión Gráfica</a><span class="sep">›</span><span>UD2 · Normalización y representación industrial</span><span class="sep">›</span><span>T10 · Tolerancias dimensionales y ajustes</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 · Geometría y sistemas de representación</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Construcciones geométricas y tangencias</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Curvas cónicas y transformaciones en el plano</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Sistema diédrico</a>
@@ -168,6 +170,23 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">10</span><div class="shx"><p class="kick">UD2 · Normalización y representación industrial · Tema 10</p><h2 id="t10">Tolerancias dimensionales y ajustes</h2><div class="tags"><span class="tag">UD2 · Normalización y representación industrial</span><span class="tag">Cuestión y cálculo</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Por qué hacen falta tolerancias:</b> Fabricar exactamente una medida es imposible y absurdamente caro.</li><li><b>Ajustes: juego, apriete e indeterminado:</b> Un ajuste combina un agujero y un eje del mismo nominal.</li><li><b>Por qué hay tolerancias:</b> Es imposible fabricar dos piezas idénticas.</li><li><b>El sistema ISO: letra y número:</b> Los valores se leen en las tablas según el diámetro nominal y el grado.</li><li><b>Lo que tienes que saber:</b> Agujero: T=D<sub>s</sub>-D<sub>i</sub>; D<sub>M</sub>=D<sub>N</sub>+D<sub>s</sub>; D<sub>m</sub>=D<sub>N</sub>+D<sub>i</sub>.</li></ul><div class="go"><a href="reels.html#r-t10-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t10"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 12 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\varnothing\)</td><td>«diámetro»</td><td>Diámetro (en una cota).</td></tr>
+<tr><td class="sym">H7/g6</td><td>«hache siete ge seis»</td><td>Ajuste: tolerancia del agujero (mayúscula) / del eje (minúscula).</td></tr>
+<tr><td class="sym">\(D_M\)</td><td>«de sub eme»</td><td>Diámetro máximo del agujero.</td></tr>
+<tr><td class="sym">\(D_m\)</td><td>«de sub eme»</td><td>Diámetro mínimo del agujero.</td></tr>
+<tr><td class="sym">\(d_M\)</td><td>«de sub eme»</td><td>Diámetro máximo del eje.</td></tr>
+<tr><td class="sym">\(d_m\)</td><td>«de sub eme»</td><td>Diámetro mínimo del eje.</td></tr>
+<tr><td class="sym">\(J_M\)</td><td>«jota sub eme»</td><td>Juego máximo.</td></tr>
+<tr><td class="sym">\(J_m\)</td><td>«jota sub eme»</td><td>Juego mínimo.</td></tr>
+<tr><td class="sym">\(D_N\)</td><td>«de sub ene»</td><td>Diámetro nominal.</td></tr>
+<tr><td class="sym">\(\in\)</td><td>«pertenece a»</td><td>Pertenece a (es un elemento de).</td></tr>
+<tr><td class="sym">\(\emptyset\)</td><td>«vacío»</td><td>Conjunto vacío: no tiene elementos.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-10">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Calcular con las tablas ISO las magnitudes de ejes y agujeros (t, di, ds, dM, dm), clasificar ajustes (juego, aprieto, indeterminado) con sus magnitudes (JM, Jm, AM, Am, TJ, TA, TI) y representar los croquis.</p><p class="lede">Dos piezas fabricadas en serie nunca son exactamente iguales: se fijan <b>tolerancias</b>, márgenes admisibles para las cotas funcionales. Convenio: <b>MAYÚSCULAS para agujeros, minúsculas para ejes</b>.</p>
 <p class="run"><b>Definiciones:</b> dimensión nominal (DN/dN, la teórica), efectiva (la medida real), límites máxima y mínima (DM/Dm, dM/dm). <b>Desviaciones</b>: superior Ds/ds = máxima − nominal; inferior Di/di = mínima − nominal. <b>Tolerancia</b> T = Ds − Di (t = ds − di). La <b>notación ISO</b> tiene tres componentes: nominal + letra de posición (posición de la zona de tolerancia respecto a la línea cero: A…ZC agujeros, a…zc ejes; H tiene Di = 0 y h tiene ds = 0; Js/js centrada) + número de <b>calidad</b> IT01…IT16 (amplitud de la zona en µm, función del grupo de diámetros; tablas).</p>
 <p class="run"><b>Ajuste:</b> relación entre un agujero y un eje que encajan. <b>Con juego</b>: el eje siempre menor (JM = DM − dm; Jm = Dm − dM ≥ 0; TJ = JM − Jm = T + t). <b>Con aprieto</b>: el eje siempre mayor (AM = dM − Dm; Am = dm − DM ≥ 0; TA = AM − Am). <b>Indeterminado</b>: puede salir juego o aprieto (TI = juego máximo + aprieto máximo). Sistemas: <b>agujero base</b> (agujero H, el más usado), <b>eje base</b> (eje h) y mixto. La elección de ajustes atiende a estado superficial, material, velocidad, temperatura y desgaste; agujero de calidad asociada a eje de calidad igual o inferior, sin diferir más de dos índices.</p>

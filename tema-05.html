@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Expresión Gráfica</a><span class="sep">›</span><span>UD2 · Normalización y representación industrial</span><span class="sep">›</span><span>T5 · Normalización, formatos y escalas</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">UD1 · Geometría y sistemas de representación</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Construcciones geométricas y tangencias</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Curvas cónicas y transformaciones en el plano</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Sistema diédrico</a>
@@ -168,6 +170,15 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c6);--tcs:var(--c6s)">
 <div class="sh"><span aria-hidden="true" class="badge">5</span><div class="shx"><p class="kick">UD2 · Normalización y representación industrial · Tema 5</p><h2 id="t5">Normalización, formatos y escalas</h2><div class="tags"><span class="tag">UD2 · Normalización y representación industrial</span><span class="tag">Cuestión y cálculo</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Formatos: la serie A:</b> Los formatos de papel se rigen por una idea elegante: un rectángulo de lados x e y tiene la propiedad de que, al partirlo por la mitad por el lado…</li><li><b>Escalas: la cota no cambia:</b> La escala es la relación entre la medida del dibujo y la medida real: E=dibujo/real.</li><li><b>Por qué se normaliza:</b> Un plano es un idioma común entre quien diseña, quien fabrica y quien inspecciona.</li><li><b>Lo que tienes que saber:</b> Formato A0: 841×1189 (≈1 m²); regla de semejanza y=x√2; A(n+1) = A(n)/2 por el lado mayor.</li><li><b>Elegir la escala de un plano paso a paso:</b> La escala normalizada se elige como la mayor que permite que la pieza quepa en el formato; las cotas siempre llevan la medida real.</li></ul><div class="go"><a href="reels.html#r-t5-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t05"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 4 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\varnothing\)</td><td>«diámetro»</td><td>Diámetro (en una cota).</td></tr>
+<tr><td class="sym">1:50</td><td>«uno a cincuenta»</td><td>Escala: 1 en el dibujo son 50 en la realidad.</td></tr>
+<tr><td class="sym">A4</td><td>«a cuatro»</td><td>Formato de papel (210 × 297 mm).</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-05">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Explicar qué es una norma y las ventajas de la normalización, los organismos (ISO, IEC, CEN, CENELEC, UNE), y manejar formatos, plegado, cuadro de rotulación y escalas.</p><p class="lede">Una <b>norma</b> es una especificación técnica establecida con la cooperación y el consenso de las partes interesadas, basada en ciencia, tecnología y experiencia, aprobada por un organismo cualificado y de <b>aplicación voluntaria</b> (la <b>reglamentación</b> es la norma de obligado cumplimiento publicada en el BOE). La normalización persigue <b>simplificación</b> (supresión de lo inútil), <b>unificación</b> (intercambiabilidad) y <b>especificación</b> (definición de materiales y productos).</p>
 <p class="run"><b>Ventajas:</b> racionaliza la fabricación (menos costes), aumenta calidad y seguridad, preserva el medio ambiente, elimina barreras técnicas a la exportación y mejora la competitividad. Objetivos: eficacia, economía, utilidad y calidad.</p>
 <p class="run"><b>Organismos:</b> internacionales ISO (todos los sectores) e IEC (electrotecnia y electrónica); europeos CEN, CENELEC y ETSI (telecomunicaciones); en España, la <b>Asociación Española de Normalización (UNE)</b> elabora las normas UNE mediante los Comités Técnicos de Normalización (CTN), y AENOR certifica. Tipos: UNE, UNE-EN (adopción de norma europea), UNE-EN ISO. Proceso: trabajos preliminares → proyecto → información pública en el BOE → propuesta → registro, edición y difusión.</p>
